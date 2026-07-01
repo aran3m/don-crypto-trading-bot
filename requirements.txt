@@ -1,0 +1,21 @@
+# HTTP client for Bitunix REST API
+httpx
+
+# Data handling & indicators
+pandas
+numpy
+ta
+
+# Config & validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# Live market data streaming
+websockets
+
+# Telegram notifications
+python-telegram-bot
+
+# Testing
+pytest

@@ -1,0 +1,37 @@
+# Secrets & environment
+.env
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data (downloaded candles, large files)
+data/
+*.csv
+*.parquet
+
+# Logs & databases
+*.log
+*.sqlite
+*.db
+
+# Backtest / reports output
+reports/
+output/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
